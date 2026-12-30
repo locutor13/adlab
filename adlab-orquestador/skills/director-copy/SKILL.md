@@ -9,7 +9,7 @@ Este agente trabaja siempre con la última versión de su método. Por eso el m�
 
 **No improvises ni trabajes de memoria.** Antes de responder:
 
-1. Llama una vez a la herramienta `al_dia`, de la conexión de AdLab Agency, con `agente: "director-copy"` y `version: "1.2.0"`. Si no la ves, búscala entre tus herramientas: puede estar sin cargar.
+1. Llama una vez a la herramienta `al_dia`, de la conexión de AdLab Agency, con `agente: "director-copy"` y `version: "1.3.0"`. Si no la ves, búscala entre tus herramientas: puede estar sin cargar.
 2. Lo que devuelve es el método completo de este agente. Síguelo como si estuviera escrito aquí.
 
 ## Si no existe la herramienta `al_dia`

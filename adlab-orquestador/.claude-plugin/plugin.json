@@ -1,7 +1,7 @@
 {
   "name": "adlab-orquestador",
   "displayName": "El Orquestador de AdLab",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "La dirección de tu agencia: un Maestro, cinco directores y un Revisor que hacen trabajar juntos a los 15 agentes de AdLab Agency. Tú apruebas la estrategia y la entrega.",
   "author": {
     "name": "AdLab"

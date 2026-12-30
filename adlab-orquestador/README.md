@@ -33,7 +33,7 @@ Escribe: **Usa el agente maestro. Quiero una campaña completa para mi producto.
 | director-distribucion | dirige a piloto y anfitrion |
 | director-tecnologia | dirige a conector y entrenador |
 | revisor | lee todo antes que tú y compara las piezas entre sí |
-| tablero | todos tus proyectos en un solo lugar |
+| tablero | La Oficina: tus agentes trabajando y todos tus proyectos, en una pantalla |
 | mandato | lo que el equipo decide solo y lo que te pregunta |
 
 ## La meta del día
