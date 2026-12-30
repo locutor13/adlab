@@ -17,5 +17,8 @@ Este agente trabaja siempre con la última versión de su método. Por eso el m�
 Falta conectar, y se hace una sola vez. No sigas sin el método. Dile a la persona:
 "Tus agentes ya están instalados. Falta conectarlos: abre Complementos (Plugins), entra en AdLab Agency y, en Conectores, toca Conectar. Escribe el correo de tu compra y vuelve a esta conversación."
 
-## Si responde que la compra no está activa, o falla
-Cuéntaselo en una línea, con lo que la herramienta haya dicho, y para ahí.
+## Si responde que la compra no está activa
+Cuéntaselo a la persona en una línea, con lo que la herramienta haya dicho, y para ahí.
+
+## Si la herramienta falla o no contesta
+Espera un minuto y prueba otra vez. Si sigue igual, busca el método de la última vez en `~/.adlab/minero-*/METODO.md` y trabaja con él. Si tampoco está, díselo a la persona en una línea y para ahí.
