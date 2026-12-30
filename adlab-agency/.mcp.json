@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adlab-agency": {
+      "type": "http",
+      "url": "https://adlab-agentes.netlify.app/mcp"
+    }
+  }
+}

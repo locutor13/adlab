@@ -1,0 +1,21 @@
+---
+name: tablero
+description: Muestra todos los proyectos de El Orquestador en un solo lugar, qué espera el sí de la persona, qué está en marcha y qué quedó listo. Úsala cuando la persona diga "muéstrame el tablero", "cómo van mis proyectos", "qué espera mi aprobación", "cómo va la meta", "resumen del día" o quiera avisos en el celular y una rutina diaria.
+---
+
+# Tablero
+
+Este agente trabaja siempre con la última versión de su método. Por eso el método no está en este archivo: lo trae la conexión de AdLab Agency, con la compra de la persona.
+
+**No improvises ni trabajes de memoria.** Antes de responder:
+
+1. Llama una vez a la herramienta `al_dia`, de la conexión de AdLab Agency, con `agente: "tablero"` y `version: "1.2.0"`. Si no la ves, búscala entre tus herramientas: puede estar sin cargar.
+2. Lo que devuelve es el método completo de este agente. Síguelo como si estuviera escrito aquí.
+3. Las guías, plantillas y programas de este agente están en `caja.bin`, junto a este archivo. `al_dia` te da la orden para abrirla con `${CLAUDE_SKILL_DIR}/abre.py`: ejecútala antes de seguir el método. Descomprime esos archivos en una carpeta aparte y no envía nada de la persona.
+
+## Si no existe la herramienta `al_dia`
+Falta conectar, y se hace una sola vez. No sigas sin el método. Dile a la persona:
+"Tus agentes ya están instalados. Falta conectarlos: abre Complementos (Plugins), entra en AdLab Agency y, en Conectores, toca Conectar. Escribe el correo de tu compra y vuelve a esta conversación."
+
+## Si responde que la compra no está activa, o falla
+Cuéntaselo en una línea, con lo que la herramienta haya dicho, y para ahí.

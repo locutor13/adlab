@@ -1,0 +1,12 @@
+{
+  "name": "adlab-agency",
+  "displayName": "AdLab Agency",
+  "version": "0.6.0",
+  "description": "Tu agencia de anuncios en Claude: 15 agentes para investigar, escribir, diseñar, editar, publicar y leer tus campañas.",
+  "author": {
+    "name": "AdLab"
+  },
+  "license": "SEE LICENSE IN LICENCIAS.md",
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://adlab-agentes.netlify.app/privacidad"
+}

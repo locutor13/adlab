@@ -1,0 +1,21 @@
+{
+  "name": "adlab",
+  "owner": {
+    "name": "AdLab"
+  },
+  "metadata": {
+    "description": "Los agentes de AdLab, siempre al día."
+  },
+  "plugins": [
+    {
+      "name": "adlab-agency",
+      "source": "./adlab-agency",
+      "description": "Tu agencia de anuncios en Claude: 15 agentes para investigar, escribir, diseñar, editar, publicar y leer tus campañas."
+    },
+    {
+      "name": "adlab-orquestador",
+      "source": "./adlab-orquestador",
+      "description": "La dirección de tu agencia: un Maestro, cinco directores y un Revisor que hacen trabajar juntos a los 15 agentes de AdLab Agency."
+    }
+  ]
+}
